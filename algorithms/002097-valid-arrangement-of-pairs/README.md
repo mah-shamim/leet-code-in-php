@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard
 
-**Topics:** `Depth-First Search`, `Graph`, `Eulerian Circuit`
+**Topics:** `Senior Staff`, `Array`, `Depth-First Search`, `Graph Theory`, `Eulerian Circuit`, `Eulerian Path`, `Semi-Eulerian Graph`, `Weekly Contest 270`
 
 You are given a **0-indexed** 2D integer array `pairs` where <code>pairs[i] = [start<sub>i</sub>, end<sub>i</sub>]</code>. An arrangement of `pairs` is **valid** if for every index `i` where `1 <= i < pairs.length`, we have <code>end<sub>i-1</sub> == start<sub>i</sub></code>.
 
@@ -50,9 +50,16 @@ Return _**any** valid arrangement of `pairs`_.
 
 
 **Hint:**
+
 1. Could you convert this into a graph problem?
 2. Consider the pairs as edges and each number as a node.
 3. We have to find an Eulerian path of this graph. Hierholzer’s algorithm can be used.
+
+
+**Similar Questions:**
+
+1. [332. Reconstruct Itinerary](https://github.com/mah-shamim/leet-code-in-php/tree/main/algorithms/000332-reconstruct-itinerary)
+2. [1971. Find if Path Exists in Graph](https://github.com/mah-shamim/leet-code-in-php/tree/main/algorithms/001971-find-if-path-exists-in-graph)
 
 
 
@@ -159,7 +166,8 @@ This approach efficiently finds a valid arrangement of pairs by treating the pro
 
 **Contact Links**
 
-If you found this series helpful, please consider giving the **[repository](https://github.com/mah-shamim/leet-code-in-php)** a star on GitHub or sharing the post on your favorite social networks 😍. Your support would mean a lot to me!
+If you found this series helpful, please consider giving the **[repository](https://github.com/mah-shamim/leet-code-in-php)** a star on GitHub or sharing the post on your favorite social networks 😍. Your support would mean a lot to me[!](https://chaindoorman.com/hzk8jsphf8?key=5ba736283dafd7f94a84865e3cc3d775)
+<a href="https://buymeacoffee.com/mah.shamim" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
 
 If you want more helpful content like this, feel free to follow me:
 

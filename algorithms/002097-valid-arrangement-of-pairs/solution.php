@@ -6,7 +6,8 @@ class Solution {
      * @param Integer[][] $pairs
      * @return Integer[][]
      */
-    function validArrangement($pairs) {
+    function validArrangement(array $pairs): array
+    {
         // Graph representation: adjacency list
         $graph = [];
         // In-degree and Out-degree for each node
