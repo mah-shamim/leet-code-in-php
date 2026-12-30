@@ -7,7 +7,8 @@ class Solution {
      * @param Integer $k
      * @return String
      */
-    function kthDistinct($arr, $k) {
+    function kthDistinct(array $arr, int $k): string
+    {
         // Step 1: Create a frequency map
         $frequency = array();
         foreach ($arr as $string) {
